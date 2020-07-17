@@ -12,8 +12,9 @@ Compile
 * navigate to the root of the CoqTL language
   1. `cd CoqTL`
   2. `cd fr.inria.atlanmod.coqtl.coq`
-* *switch* to the branch of interest
-  * `git switch flat-syntax-parametric` (**flat-syntax-parametric** branch corresponds to MODELS'2020 submission)
+* switch to the branch of interest, e.g.
+  * `flat-syntax-parametric` branch corresponds to MODELS'2020 submission, which certifies engine for proof preservation
+    * `git switch flat-syntax-parametric` ()
 * compile the CoqTL language
   1. `coq_makefile -f _CoqProject -o Makefile`
   2. `make`
