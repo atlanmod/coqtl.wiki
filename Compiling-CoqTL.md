@@ -13,7 +13,7 @@ Compile
   1. `cd CoqTL`
   2. `cd fr.inria.atlanmod.coqtl.coq`
 * switch to the branch of interest:
-  * `flat-syntax-parametric` branch corresponds to MODELS'2020 submission, which certifies engine for proof preservation
+  * *flat-syntax-parametric* branch corresponds to MODELS'2020 submission, which certifies engine for proof preservation
     * `git switch flat-syntax-parametric`
 * compile the CoqTL language:
   1. `coq_makefile -f _CoqProject -o Makefile`
@@ -22,5 +22,5 @@ Compile
 
 Misc
 ======
-* The dependencies among CoqTL files is managed by `_CoqProject` in the root of the CoqTL language. 
+* The dependencies among CoqTL files is managed by *_CoqProject* in the root of the CoqTL language. 
 * This page serves both for WINDOWS and LINUX users. If encounter trouble, please send an [ISSUE](https://github.com/atlanmod/CoqTL/issues).
