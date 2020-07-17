@@ -22,4 +22,4 @@ Compile
 Misc
 ======
 * The dependencies among CoqTL files is managed by `_CoqProject` in the root of the CoqTL language. 
-* This page serves both for WINDOWS and LINUX users.
+* This page serves both for WINDOWS and LINUX users. If encounter trouble, please send an [ISSUE](https://github.com/atlanmod/CoqTL/issues)
